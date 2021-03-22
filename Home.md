@@ -12,3 +12,7 @@ Currently the application provides below functionalities:
 * Retrieve Airport details for particular airport
 * Retrieve list of runways for given airport
 * Retrieve count of airports per country
+
+# API Interface specification
+Interface specification for the APIs exposed for application is present below:
+[Airport Management Specification](https://github.com/Shikha91Jain/airport-management/blob/master/src/main/resources/swagger/airport-management.yaml)
